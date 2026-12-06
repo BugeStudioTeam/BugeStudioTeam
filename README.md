@@ -1,9 +1,12 @@
 <p align="center">
-  <img src="https://github.com/BugeStudioTeam/BugeStudioTeam/blob/main/icon.png" alt="Buge Studio" width="75%">
+  <img src="assets/icon.png" alt="Buge Studio" width="75%">
 </p>
 
 <p align="center">
-  <img src="https://github.com/BugeStudioTeam/BugeStudioTeam/blob/main/BugeStudio.svg">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/dark/title.svg"/>
+    <img src="assets/readme/light/title.svg" alt="Buge Studio" width="520"/>
+  </picture>
 </p>
 
 <p align="center">
@@ -28,7 +31,7 @@
   
 </p>
 
-## <img src="https://github.com/BugeStudioTeam/BugeStudioTeam/blob/main/philosophy.svg" alt="Philosophy" width="24"/> Our Philosophy
+## <img src="assets/readme/icons/philosophy.svg" alt="Philosophy" width="24"/> Our Philosophy
 
 > **No bloat, no distractions. Fully open source.** > Clean, powerful, and transparent software for Android, Linux & Windows users.
 
@@ -36,7 +39,7 @@ We believe software should be **simple, powerful, and transparent**. Every tool 
 
 ---
 
-## <img src="https://github.com/BugeStudioTeam/BugeStudioTeam/blob/main/projects.svg" alt="Projects" width="24"/> Featured Projects
+## <img src="assets/readme/icons/projects.svg" alt="Projects" width="24"/> Featured Projects
 
 | Project | Stars | Description | Tech Stack |
 | :--- | :--- | :--- | :--- |
@@ -49,7 +52,7 @@ We believe software should be **simple, powerful, and transparent**. Every tool 
 
 ---
 
-## <img src="https://github.com/BugeStudioTeam/BugeStudioTeam/blob/main/activity.svg" alt="Organization Stats & Activity" width="24"/> Organization Stats & Activity
+## <img src="assets/readme/icons/activity.svg" alt="Organization Stats & Activity" width="24"/> Organization Stats & Activity
 
 <p align="center">
     <!-- GitHub Stats -->
@@ -62,11 +65,11 @@ We believe software should be **simple, powerful, and transparent**. Every tool 
 
 ---
 
-## <img src="https://github.com/BugeStudioTeam/BugeStudioTeam/blob/main/contact.svg" alt="Contact" width="24"/> Connect With Us
+## <img src="assets/readme/icons/contact.svg" alt="Contact" width="24"/> Connect With Us
 
--   📧 **Open Source**: Submit feedback or contribute via E-mail (CreepyNightmares@proton.me), (buge@bugestudio.website), (pCreepyNightmares@gmail.com)
--   💬 **Telegram Channel**: [https://t.me/bugestudio](https://t.me/bugestudio)
--   🌐 **Official Website**: [https://bugestudio.website](https://bugestudioteam.github.io)
+-   **Open Source**: Submit feedback or contribute via E-mail (CreepyNightmares@proton.me), (buge@bugestudio.website), (pCreepyNightmares@gmail.com)
+-   **Telegram Channel**: [https://t.me/bugestudio](https://t.me/bugestudio)
+-   **Official Website**: [https://bugestudio.website](https://bugestudioteam.github.io)
 
 ---
 
