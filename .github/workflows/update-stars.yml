@@ -38,7 +38,7 @@ jobs:
               "Buge-Player":      "BugeStudioTeam/Buge-Player",
               "Buge-Calculator":  "BugeStudioTeam/Buge-Calculator",
               "Buge-Store":       "BugeStudioTeam/Buge-Store",
-              "Zynox":            "BugeStudioTeam/Zynox",
+              "ZynoxCode":            "BugeStudioTeam/ZynoxCode",
           }
 
           def get_stars(slug):
@@ -69,7 +69,7 @@ jobs:
 
           pattern = re.compile(
               r"^(\|\s*\[[^\]]*\]\(https://github\.com/BugeStudioTeam/"
-              r"(?P<repo>Buge-App-Manager|Buge-Files|Buge-Player|Buge-Calculator|Buge-Store|Zynox)"
+              r"(?P<repo>Buge-App-Manager|Buge-Files|Buge-Player|Buge-Calculator|Buge-Store|ZynoxCode)"
               r"\)\s*\|\s*)"
               r"(?P<stars>\d+)"
               r"(\s*\|.*)$",
