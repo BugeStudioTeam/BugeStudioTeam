@@ -44,9 +44,9 @@ We believe software should be **simple, powerful, and transparent**. Every tool 
 | Project | Stars | Description | Tech Stack |
 | :--- | :--- | :--- | :--- |
 | [**Buge App Manager**](https://github.com/BugeStudioTeam/Buge-App-Manager) | 413 | Powerful Android app & permission management tool. Requires Shizuku, Dhizuku or ROOT. | `Kotlin` `Tool` `Android` |
-| [**Buge Files**](https://github.com/BugeStudioTeam/Buge-Files) | 83 | Buge Files is a modern Android file manager built with Material Design 3 Expressive. | `Kotlin` `Files` `Android` |
+| [**Buge Files**](https://github.com/BugeStudioTeam/Buge-Files) | 84 | Buge Files is a modern Android file manager built with Material Design 3 Expressive. | `Kotlin` `Files` `Android` |
 | [**Buge Player**](https://github.com/BugeStudioTeam/Buge-Player) | 23 | Buge Player is a privacy-first Android media player with Material Design 3. | `Kotlin` `MediaPlayer` `Android` |
-| [**Buge Calculator**](https://github.com/BugeStudioTeam/Buge-Calculator) | 23 | Buge Calculator is a powerful, privacy first Android scientific calculator. | `Kotlin` `Calculator` `Android` |
+| [**Buge Calculator**](https://github.com/BugeStudioTeam/Buge-Calculator) | 24 | Buge Calculator is a powerful, privacy first Android scientific calculator. | `Kotlin` `Calculator` `Android` |
 | [**Buge Store**](https://github.com/BugeStudioTeam/Buge-Store) | 24 | Buge Store Android client is a modern Android app catalogue built with Jetpack Compose and Material Design 3 Expressive. | `Kotlin` `Store` `Android` |
 | [**ZynoxCode**](https://github.com/BugeStudioTeam/ZynoxCode) | 5 | ZynoxCode - An AI coding agent with multi-provider reasoning, layered security, persistent conversations, and a first-class workspace toolchain. | `Typescript` `Agent` `AI` |
 
