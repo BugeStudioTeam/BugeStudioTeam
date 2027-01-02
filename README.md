@@ -75,6 +75,6 @@ We believe software should be **simple, powerful, and transparent**. Every tool 
 
 <p align="center">
   <sub>
-    © 2026 Buge Studio
+    © 2027 Buge Studio
   </sub>
 </p>
